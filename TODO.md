@@ -1,0 +1,25 @@
+# Roadmap
+
+- [x] **Configuration File Support**: Load defaults from `~/.config/oil/config.yaml`.
+- [x] **Dynamic Model Integration**: Fetch and select models from the Ollama API.
+- [x] **Dynamic Model UI**: Select model in TUI if not configured.
+- [x] **Resilience**: Better error handling and friendly failure states.
+- [x] **Advanced Session Management**: Support for named sessions via `--session`.
+- [x] **Unit Testing**: Add Go unit tests for internal logic.
+- [x] **Optimization**: Lazy model validation for faster startup.
+- [x] **Diagnostics**: Verbose error messaging for missing models and connection failures.
+- [x] **Interactive REPL**: Support for multi-turn conversational loops in interactive mode.
+- [x] **Direct File Ingestion**: Support for `-f`/`--file` flags to inject file content as context.
+- [x] **Markdown Syntax Highlighting**: Configurable markdown rendering themes via `--theme`.
+- [x] **Interactive Command Editor**: Upgrade `--cmd` verification to an editable text area before execution.
+- [x] **Session Librarian Interface**: Support for listing and deleting sessions via `--list-sessions` and `--delete-session`.
+- [x] **Token Usage Visualization**: Display token usage and processing stats in the TUI.
+- [x] **Git Context Awareness**: Support for `--git` flag to inject git diffs as context.
+- [x] **Prompt Macros & Aliases**: Support for custom shorthand in config that expands to full prompts.
+- [x] **Smart Model Recovery**: Gracefully handle missing models in interactive mode by triggering model selector.
+- [x] **Structured Output Enforcement**: Support for `--json` flag to force JSON output.
+- [x] **Vision Model Support**: Support for `-i`/`--image` flags to attach images to multimodal models.
+- [x] **Recursive Directory Context**: Support for `--context` flag to recursively include directory contents as context.
+- [x] **Context Optimization**: Support for `.gitignore` rules in recursive directory context.
+- [x] **Self-Update Mechanism**: Add an `oil --update` command to check for the latest binary.
+- [x] **Local Context RAG**: Support for `--rag` flag to index and search directory context using embeddings.

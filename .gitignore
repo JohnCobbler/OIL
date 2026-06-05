@@ -1,0 +1,6 @@
+oil
+mock_ollama
+tests/*.png
+ttyd
+tests/mock_ollama/mock_server
+.claude/ledger/
